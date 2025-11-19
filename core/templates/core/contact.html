@@ -1,0 +1,27 @@
+{% extends 'core/base.html' %}
+
+{% block title %}¿Quién soy?{% endblock %}
+
+{% block background %}{% load static %}{% static 'core/img/about-bg.jpg' %}{% endblock %}
+
+{% block headers %}
+<h1>Sobre Mí</h1>
+<span class="subheading">Futura Ingeniera (Espero)</span>
+{% endblock %}
+
+{% block content %}
+<div class="row"> 
+    <div class="col-lg-3 col-md-4 offset-lg-1">
+        <img class="img-fluid avatar" src="{% static 'core/img/avatar.jpg' %}" alt="">
+    </div>
+    <div class="col-lg-7 col-md-8">
+        <h2 class="section-heading">Jenifer Becerril Ordaz</h2>   
+        
+        <p>Tengo 19 años, soy orgullosamente del Estado de México y actualmente estoy en la misión imposible de convertirme en Ingeniera en Sistemas (la misma carrera de los valientes).</p>
+        
+        <p>Mi vida se resume en: café, tareas a media noche y pelear con código que no quiere compilar. Estoy en esa etapa donde celebro cuando me sale un "Hola Mundo" sin errores a la primera.</p>
+
+        <p>Aunque todavía soy joven, ya desarrollo habilidades vitales como programar bajo presión y buscar soluciones en foros oscuros de internet. ¿Mi meta? Dominar el mundo digital, un bug a la vez.</p>
+    </div>
+</div>
+{% endblock %}
